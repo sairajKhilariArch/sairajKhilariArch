@@ -1,232 +1,115 @@
-<!-- ==================== HEADER ==================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,30:f97316,65:6d28d9,100:8b5cf6&height=200&section=header&text=Sairaj%20Khilari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Sairaj Khilari animated banner" />
-
-<img align="center" src="https://avatars.githubusercontent.com/u/157227948?v=4&s=200" width="120" alt="avatar" />
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · sairajkhilariarch</sub></p>
+<h1>SAIRAJ KHILARI Arch</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>im a Rust Lang user and Student</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in india</sub></p>
+<p><a href="https://github.com/sairajkhilariarch">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/157227948?u=735b75d96a3125d147b79ae274966fbba1784a87&amp;v=4" width="180" alt="SAIRAJ KHILARI Arch GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-<div align="center">
-
-# **SAIRAJ KHILARI**
-
-*<i>Rust-first developer · Python developer · Game & OS development enthusiast</i>*
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-Rust%20%7C%20Python-8b5cf6?style=for-the-badge&logo=rust&logoColor=white" alt="Rust and Python focus" />
-<img src="https://img.shields.io/badge/OS-Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
-<img src="https://img.shields.io/badge/ENV-Hyprland-1E1E2E?style=for-the-badge&logo=linux&logoColor=8b5cf6" alt="Hyprland" />
-
-<br/><br/>
-
-<a href="https://github.com/sairajKhilariArch">
-  <img src="https://img.shields.io/badge/GitHub-%40sairajKhilariArch-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-</a>
-
-</div>
-
-<!-- ==================== ABOUT ME ==================== -->
-
-## ✨ About Me
-
-<div align="center">
-
-**MCA student at Parul University, Vadodara, Gujarat, India**
-
-</div>
-
-I'm focused on building a strong foundation in **systems programming, software development, and low-level computing**. My primary language is **Rust**, with **Python** as my second language. I'm exploring game development and operating system development while using and customizing Arch Linux.
-
-- 🦀 **Rust** — safe, efficient, performance-oriented software.
-- 🐍 **Python** — scripting, automation, and rapid prototyping.
-- 🎮 **Game Development** — gameplay, graphics, physics, and architecture.
-- ⚙️ **OS Development** — kernels, memory management, processes, and system internals.
-- 🐧 **Arch Linux** — customizing my environment with **Hyprland**.
-- 🔬 **Learning by experimenting** — building projects and understanding how things work internally.
-
-> **My philosophy:** Understand the fundamentals, build from the ground up, and never stop experimenting.
-
----
-
-## 📦 Featured Projects
-
-<div align="center">
-
-### 🚀 What I'm Working On
-
-| Project | Description | Stack | Stars |
-|:---|:---|:---|:---|
-| [Saarthi-Studio](https://github.com/sairajKhilariArch/Saarthi-Studio) | A Rust-powered desktop workspace for connecting multiple AI tools | Rust | <img src="https://img.shields.io/github/stars/sairajKhilariArch/Saarthi-Studio?style=flat-square&logo=github&color=8b5cf6" alt="stars" /> |
-| [SOSLS-OS](https://github.com/sairajKhilariArch/SOSLS-OS) | Shadow OS with Linux from Scratch for game engine and game development | Rust, OS | <img src="https://img.shields.io/github/stars/sairajKhilariArch/SOSLS-OS?style=flat-square&logo=github&color=8b5cf6" alt="stars" /> |
-| [my-linux](https://github.com/sairajKhilariArch/my-linux) | My Arch Linux setup — Hyprland, Neovim, and environment configuration | Shell, Config | <img src="https://img.shields.io/github/stars/sairajKhilariArch/my-linux?style=flat-square&logo=github&color=8b5cf6" alt="stars" /> |
-| [YTDL-TUI](https://github.com/sairajKhilariArch/YTDL-TUI) | A terminal user interface for downloading YouTube videos | Rust, TUI | <img src="https://img.shields.io/github/stars/sairajKhilariArch/YTDL-TUI?style=flat-square&logo=github&color=8b5cf6" alt="stars" /> |
-| [mandala-launcher](https://github.com/sairajKhilariArch/mandala-launcher) | Mandala Launcher — ultra-fast, memory-safe desktop launcher | Rust | <img src="https://img.shields.io/github/stars/sairajKhilariArch/mandala-launcher?style=flat-square&logo=github&color=8b5cf6" alt="stars" /> |
-| [neat-chrome-dinosaur](https://github.com/sairajKhilariArch/neat-chrome-dinosaur) | NEAT algorithm applied to the Chrome Dinosaur game in Python | Python | <img src="https://img.shields.io/github/stars/sairajKhilariArch/neat-chrome-dinosaur?style=flat-square&logo=github&color=8b5cf6" alt="stars" /> |
-
-</div>
-
-<div align="center">
-<img src="https://img.shields.io/badge/View%20all-projects-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-</div>
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Degree-Master%20of%20Computer%20Applications-6d28d9?style=for-the-badge" alt="Master of Computer Applications" />
-
-### Master of Computer Applications (MCA)
-
-**Parul University**
-
-Vadodara, Gujarat, India
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages & Core Tools
-
-<img src="https://skillicons.dev/icons?i=rust,python,bash&theme=dark" alt="Rust, Python, and Bash" />
-
-### Operating System & Development Environment
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,neovim,vscode,md&theme=dark" alt="Linux, Git, GitHub, Neovim, VS Code, and Markdown" />
-
-| Language | Use |
-|:---|:---|
-| 🦀 **Rust** | Systems programming, performance-critical and low-level development |
-| 🐍 **Python** | Automation, scripting, rapid prototyping, and AI experiments |
-| 🟨 **C/C++** | Low-level systems, game engines, and OS internals |
-| 🟢 **Go** | Tools and cloud-native utilities |
-| 🟦 **Kotlin** | Android development experiments |
-
-### Operating System & Environment
-
-<img src="https://img.shields.io/badge/Arch-Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
-<img src="https://img.shields.io/badge/Window%20Manager-Hyprland-1E1E2E?style=flat-square&logo=linux&logoColor=8b5cf6" alt="Hyprland" />
-<img src="https://img.shields.io/badge/Editor-Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
-<img src="https://img.shields.io/badge/Terminal-Kitty-4EAA25?style=flat-square&logo=zsh&logoColor=white" alt="Kitty" />
-<img src="https://img.shields.io/badge/Shell-Zsh-1793D1?style=flat-square&logo=zsh&logoColor=white" alt="Zsh" />
-
-</div>
-
----
-
-## 🐧 My Linux Setup
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/POWERED%20BY-ARCH%20LINUX-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Powered by Arch Linux" />
-<img src="https://img.shields.io/badge/WINDOW%20MANAGER-HYPRLAND-1E1E2E?style=for-the-badge&logo=linux&logoColor=8b5cf6" alt="Hyprland" />
-
-</div>
-
-| Component | Setup |
-|:--|:--|
-| 🐧 Distribution | **Arch Linux** |
-| 🪟 Window manager | **Hyprland** |
-| 🔐 Display manager | **SDDM** |
-| 🐚 Shell | **Zsh / Bash** |
-| 🖥️ Terminal | **Kitty / Alacritty** |
-| ✍️ Editor | **Neovim** |
-| 🎨 Aesthetic | Minimal, dark, keyboard-driven |
-
-I enjoy experimenting with Linux customization and building a development environment that is comfortable, efficient, and tailored to my workflow.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<div style="display:inline-block;">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sairajKhilariArch&show_icons=true&theme=radical&hide_border=true&bg_color=161616&title_color=8b5cf6&icon_color=f97316&text_color=c9d1d9" alt="GitHub statistics" />
-
-</div>
-<div style="display:inline-block;margin-left:18px;">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairajKhilariArch&layout=compact&theme=radical&hide_border=true&bg_color=161616&title_color=8b5cf6&text_color=c9d1d9" alt="Most used programming languages" />
-
-</div>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=sairajKhilariArch&locale=en&mode=daily&theme=radical&hide_border=true&background=161616&stroke=8b5cf6&ring=8b5cf6&fire=f97316&currStreakLabel=f97316" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-## 📈 This Year's Contributions
-
-<div align="center">
-
-### Contributions this year
-
-<!-- CONTRIBUTIONS_START -->817<!-- CONTRIBUTIONS_END -->
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/8b5cf6/sairajKhilariArch" alt="Sairaj Khilari's GitHub contribution calendar" width="100%" />
-
-<br/><br/>
-*Every contribution is another step in the learning process.*
-
-</div>
-
----
-
-## 🤝 Let's Collaborate
-
-I'm interested in collaborating on projects involving:
-
-- 🦀 **Rust and Python** projects.
-- 🎮 **Game development** experiments.
-- ⚙️ **Operating system development** and low-level systems projects.
-- 🐧 **Arch Linux dotfiles**, Hyprland configurations, and developer tooling.
-- 🔧 Open-source utilities and interesting software experiments.
-
-I'm always interested in learning from other developers, exploring new ideas, and building useful things together.
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/sairajKhilariArch">
-  <img src="https://img.shields.io/badge/GitHub-%40sairajKhilariArch-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/sairajKhilariArch?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-My%20Repositories-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-</a>
-
-<br/><br/>
-
-*Building. Breaking. Learning. Repeating.*
-
-</div>
-
----
-
-<!-- ==================== ANIMATED FOOTER ==================== -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,30:f97316,65:6d28d9,100:8b5cf6&height=150&section=footer&animation=fadeIn" width="100%" alt="Animated purple and orange footer" />
-
-</div>
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · Rust · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>18 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>946 contributions · 116 active days</p></td>
+</tr>
+</table>
+
+<p><sub>im a Rust Lang user and Student</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>18</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>946</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="SAIRAJ KHILARI Arch GitHub proof metrics" />
+</picture>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&repos=sairajkhilariarch%2FConcepts-understanding-rust%2Csairajkhilariarch%2FDistributed_task_scheduler%2Csairajkhilariarch%2Fmandala-launcher%2Csairajkhilariarch%2FRepeated-Comment-Detection-System&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&repos=sairajkhilariarch%2FConcepts-understanding-rust%2Csairajkhilariarch%2FDistributed_task_scheduler%2Csairajkhilariarch%2Fmandala-launcher%2Csairajkhilariarch%2FRepeated-Comment-Detection-System&v=recruiter-projects-1&mode=dark" width="100%" alt="SAIRAJ KHILARI Arch selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/sairajKhilariArch/Concepts-understanding-rust">Concepts-understanding-rust</a></h3>
+<p>making this project to understand the rust concepts and publish the concepts CLI and GUI exe files</p>
+<p><sub>Rust · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/sairajKhilariArch/Concepts-understanding-rust">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/sairajKhilariArch/Distributed_task_scheduler">Distributed_task_scheduler</a></h3><p>Tiny Project for Distributed Computing</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sairajKhilariArch/mandala-launcher">mandala-launcher</a></h3><p>Mandala Launcher (mandala-shell) is a ultra-fast, memory-safe, anti-dopamine mobile shell. Features a 3-panel spatial layout, Slint UI graphics, dynam</p><p><sub>Rust · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/sairajKhilariArch/Repeated-Comment-Detection-System">Repeated-Comment-Detection-System</a></h3><p>Tiny Project for Social Media</p><p><sub>HTML · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="SAIRAJ KHILARI Arch technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>60% of public code</sub></td>
+<td width="20%" align="center"><strong>Rust</strong><br /><sub>26% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sairajkhilariarch&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157227948%3Fu%3D735b75d96a3125d147b79ae274966fbba1784a87%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="SAIRAJ KHILARI Arch contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/sairajkhilariarch">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>SAIRAJ KHILARI Arch · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
