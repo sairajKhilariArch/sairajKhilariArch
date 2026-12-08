@@ -14,15 +14,15 @@
 
 ## 🧑‍💻 About Me
 
-Hey there! I'm **SAIRAJ KHILARI Arch**, a developer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding how technology works under the hood.
+I'm **SAIRAJ KHILARI Arch**, a developer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding how technology works under the hood.
 
 - 🎓 MCA student specializing in Artificial Intelligence.
 - 🤖 Exploring Artificial Intelligence, Machine Learning and Local LLMs.
 - 🦀 Interested in Rust, Python, Java and system programming.
-- 💻 Building desktop applications, AI-powered tools and software projects.
+- 💻 Building desktop applications and AI-powered tools.
 - 🐧 Interested in Linux, operating systems and open-source development.
-- 🔬 Exploring model optimization, local inference and AI development.
-- 🚀 Learning by building real-world projects and experimenting with new technologies.
+- 🔬 Exploring model optimization and local AI inference.
+- 🚀 Learning through real-world projects and experimentation.
 
 **My philosophy:** Learn something new, build something useful, and never stop experimenting.
 
@@ -119,14 +119,13 @@ Hey there! I'm **SAIRAJ KHILARI Arch**, a developer and technology enthusiast pa
 &#x20; \<img src="[https://img.shields.io/badge/System%20Programming-orange?style=for-the-badge&logo=rust&logoColor=white](https://img.shields.io/badge/System%20Programming-orange?style=for-the-badge\&logo=rust\&logoColor=white)" alt="System Programming" />
 &#x20; \<img src="[https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white](https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge\&logo=opensourceinitiative\&logoColor=white)" alt="Open Source" />
 &#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux" />
-&#x20; \<img src="[https://img.shields.io/badge/Software%20Development-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Software%20Development-0078D4?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="Software Development" />
 \</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/sairaj-khilari-5337b9288/](https://www.linkedin.com/in/sairaj-khilari-5337b9288/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn" width="48" />   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:sairajkhilari191918110+github1\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" alt="Gmail" width="48" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://github.com/sairajkhilariarch](https://github.com/sairajkhilariarch)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" alt="GitHub" width="48" />   \</a> \</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/sairaj-khilari-5337b9288/](https://www.linkedin.com/in/sairaj-khilari-5337b9288/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn" width="48" />   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:sairajkhilari191918110+github1\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" alt="Gmail" width="48" />   \</a>   \&nbsp;\&nbsp;   \<a href="[https://github.com/sairajkhilariarch](https://github.com/sairajkhilariarch)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" alt="GitHub" width="48" />   \</a> \</p>
 
 \<p align="center">   \<a href="[https://www.linkedin.com/in/sairaj-khilari-5337b9288/](https://www.linkedin.com/in/sairaj-khilari-5337b9288/)">LinkedIn\</a>   \&nbsp; • \&nbsp;   \<a href="mailto\:sairajkhilari191918110+github1\@gmail.com">Email\</a>   \&nbsp; • \&nbsp;   \<a href="[https://github.com/sairajkhilariarch](https://github.com/sairajkhilariarch)">GitHub\</a> \</p>
 
