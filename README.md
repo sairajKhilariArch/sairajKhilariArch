@@ -134,19 +134,11 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/sairajKhilariArch/Saarthi-Studio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sairajKhilariArch&repo=Saarthi-Studio&theme=github_dark&hide_border=true" alt="Saarthi-Studio repository card" />
-</a>
-<a href="https://github.com/sairajKhilariArch/YTDL-TUI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sairajKhilariArch&repo=YTDL-TUI&theme=github_dark&hide_border=true" alt="YTDL-TUI repository card" />
-</a>
+<a href="https://github.com/sairajKhilariArch/Saarthi-Studio"><img src="https://github-stats-extended.vercel.app/api/pin/?username=sairajKhilariArch&repo=Saarthi-Studio&theme=github_dark&hide_border=true" alt="Saarthi-Studio card" /></a>
+<a href="https://github.com/sairajKhilariArch/YTDL-TUI"><img src="https://github-stats-extended.vercel.app/api/pin/?username=sairajKhilariArch&repo=YTDL-TUI&theme=github_dark&hide_border=true" alt="YTDL-TUI card" /></a>
 <br/>
-<a href="https://github.com/sairajKhilariArch/mandala-launcher">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sairajKhilariArch&repo=mandala-launcher&theme=github_dark&hide_border=true" alt="mandala-launcher repository card" />
-</a>
-<a href="https://github.com/sairajKhilariArch/my-linux">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sairajKhilariArch&repo=my-linux&theme=github_dark&hide_border=true" alt="my-linux repository card" />
-</a>
+<a href="https://github.com/sairajKhilariArch/mandala-launcher"><img src="https://github-stats-extended.vercel.app/api/pin/?username=sairajKhilariArch&repo=mandala-launcher&theme=github_dark&hide_border=true" alt="mandala-launcher card" /></a>
+<a href="https://github.com/sairajKhilariArch/my-linux"><img src="https://github-stats-extended.vercel.app/api/pin/?username=sairajKhilariArch&repo=my-linux&theme=github_dark&hide_border=true" alt="my-linux card" /></a>
 
 </div>
 
@@ -157,7 +149,7 @@ flowchart LR
 <div align="center">
 
 <a href="https://star-history.com/#sairajKhilariArch/Saarthi-Studio&Date">
-  <img src="https://api.star-history.com/svg?repos=sairajKhilariArch/Saarthi-Studio&YTDL-TUI&mandala-launcher&type=Date&theme=dark" alt="Star history chart" />
+  <img src="https://api.star-history.com/svg?repos=sairajKhilariArch/Saarthi-Studio,sairajKhilariArch/YTDL-TUI,sairajKhilariArch/mandala-launcher&type=Date&theme=dark" alt="Star history chart" />
 </a>
 
 *Open the chart link to see the full star history.*
@@ -212,7 +204,7 @@ flowchart LR
 
 **Status:** Rust — *core* · Python — *core* · Local LLMs — *learning* · OS work — *learning*[^stats]
 
-[^stats]: Taken from my GitHub language and activity cards below.
+[^stats]: Taken from my GitHub statistics and top languages cards below.
 
 ---
 
@@ -254,32 +246,12 @@ I drive Hyprland with combos like <kbd>Super</kbd> + <kbd>Q</kbd>, <kbd>Super</k
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sairajKhilariArch&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub statistics" />
+<img src="https://github-stats-extended.vercel.app/api?username=sairajKhilariArch&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" height="165" alt="GitHub statistics" />
 <img src="https://streak-stats.demolab.com?user=sairajKhilariArch&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairajKhilariArch&layout=donut&theme=github_dark&hide_border=true&langs_count=8" height="200" alt="Most used programming languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=sairajKhilariArch&theme=github_dark&hide_border=true" alt="WakaTime coding activity" />
-
-<details>
-<summary><b>🏆 GitHub trophies and weekly coding time — click to open</b></summary>
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=sairajKhilariArch&theme=darkhub&no-frame=true&no-bg=true&column=4" width="90%" alt="GitHub achievements" />
-
-<br/><br/>
-
-*WakaTime needs a free account and a public WakaTime username. If the card looks empty, connect WakaTime first.*
-
-</details>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sairajKhilariArch&bg_color=0d1117&color=8b5cf6&line=f97316&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sairajKhilariArch&layout=donut&theme=github_dark&hide_border=true&langs_count=8" height="200" alt="Most used programming languages" />
 
 </div>
 
@@ -293,8 +265,8 @@ I drive Hyprland with combos like <kbd>Super</kbd> + <kbd>Q</kbd>, <kbd>Super</k
   <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/sairajKhilariArch/sairajKhilariArch/output/github-contribution-grid-snake.svg" />
 </picture>
 
-> [!WARNING]
-> The snake needs one run first. Go to the **Actions** tab, open **generate animation**, and click **Run workflow**. The snake then shows here. It updates every day on its own.
+> [!NOTE]
+> The snake is made by a GitHub Action in this repo. It updates every day on its own. If you fork this profile, run the Action once from the Actions tab.
 
 </div>
 
