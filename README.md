@@ -276,7 +276,7 @@ I drive Hyprland with combos like <kbd>Super</kbd> + <kbd>Q</kbd>, <kbd>Super</k
 
 <div align="center">
 
-### 🔥 <!-- CONTRIBUTIONS_START -->980<!-- CONTRIBUTIONS_END --> contributions this year
+### 🔥 <!-- CONTRIBUTIONS_START -->1012<!-- CONTRIBUTIONS_END --> contributions this year
 
 <br/>
 
