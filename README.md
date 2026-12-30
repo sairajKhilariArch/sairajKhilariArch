@@ -1,64 +1,65 @@
 <!-- Contribution count is updated by .github/workflows/update-contributions.yml. Keep both markers. -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:4f46e5,100:06b6d4&height=210&section=header&text=Sairaj%20Khilari&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Building%20tools%20to%20understand%20how%20technology%20works&descAlignY=59&descSize=16" width="100%" alt="Sairaj Khilari — building tools to understand technology" />
+# `sairaj@github:~$` hello, world.
 
-### Rust · Python · Local AI · Systems
+```text
+  SAIRAJ KHILARI
+  ─────────────────────────────────────────
+  RUST  /  PYTHON  /  LINUX  /  LOCAL AI
 
-MCA in Artificial Intelligence at Parul University, India.
+  build things. break things. understand things.
+```
 
-[Explore my projects](#selected-projects) · [What I'm learning](#currently-exploring) · [LinkedIn](https://www.linkedin.com/in/sairaj-khilari-5337b9288/) · [Contact](mailto:sairajkhilari191918110+github1@gmail.com)
-
-<img src="https://skillicons.dev/icons?i=rust,python,linux,git,neovim&perline=5" alt="Rust, Python, Linux, Git and Neovim" />
+[Projects](#-ls-projects) · [Stack](#-cat-stacktxt) · [Learning](#-currently-exploring) · [Activity](#-git-activity) · [Contact](#-contact)
 
 </div>
 
-## About
+## `$ whoami`
 
-I learn by building small tools, breaking them, fixing them and understanding what happens underneath. I'm especially interested in local AI, desktop software and operating systems.
+```text
+name       : Sairaj Khilari
+location   : India
+education  : MCA in Artificial Intelligence, Parul University
+interests  : systems, desktop software, local AI, developer tools
+approach   : understand the basics before adding complexity
+```
 
-- **Build with:** Rust for systems and desktop tools; Python for automation and AI experiments.
-- **Explore:** Local LLMs, AI agents, Linux internals and low-level programming.
-- **Approach:** Understand the basics before adding complexity.
+I learn by building small tools, breaking them, fixing them and understanding what happens underneath. Rust is my choice for systems and desktop experiments; Python is my tool for automation and AI research.
 
-## Selected projects
+## `$ ls projects/`
 
-| Project | What it does | Technology |
-| --- | --- | --- |
-| [Saarthi-Studio](https://github.com/sairajKhilariArch/Saarthi-Studio) | Desktop workspace for multiple AI providers, chat history and coding tools. | Rust |
-| [YTDL-TUI](https://github.com/sairajKhilariArch/YTDL-TUI) | Terminal interface for downloading YouTube videos and playlists. | Rust · TUI |
-| [mandala-launcher](https://github.com/sairajKhilariArch/mandala-launcher) | Mobile shell with a three-panel layout and dynamic themes. | Rust · Slint |
-| [RuleBench](https://github.com/sairajKhilariArch/rule-interference-benchmark) | Experiments with semantic errors in LLM-generated code and SQL. | Python · LLMs |
-| [my-linux](https://github.com/sairajKhilariArch/my-linux) | Arch Linux configuration, including Hyprland and Neovim. | Shell |
-| [SOSLS-OS](https://github.com/sairajKhilariArch/SOSLS-OS) | Shadow OS project built with Linux From Scratch. | Systems |
+| Directory | Description | Stack |
+|:---|:---|:---|
+| [`Saarthi-Studio/`](https://github.com/sairajKhilariArch/Saarthi-Studio) | Desktop AI workspace and coding tools | Rust |
+| [`YTDL-TUI/`](https://github.com/sairajKhilariArch/YTDL-TUI) | Terminal video and playlist downloader | Rust · TUI |
+| [`mandala-launcher/`](https://github.com/sairajKhilariArch/mandala-launcher) | Mobile shell with dynamic themes | Rust · Slint |
+| [`RuleBench/`](https://github.com/sairajKhilariArch/rule-interference-benchmark) | Semantic errors in generated code and SQL | Python · LLM |
+| [`my-linux/`](https://github.com/sairajKhilariArch/my-linux) | Personal Arch Linux configuration | Shell |
+| [`SOSLS-OS/`](https://github.com/sairajKhilariArch/SOSLS-OS) | Linux From Scratch experiment | Systems |
 
-[View all repositories →](https://github.com/sairajKhilariArch?tab=repositories)
+`$ ls --all` → [All repositories](https://github.com/sairajKhilariArch?tab=repositories)
 
-## Tools & interests
+## `$ cat stack.txt`
 
-| Area | Tools / interests |
-| --- | --- |
-| Languages | Rust, Python, Bash, C, C++ |
-| Local AI | Ollama, LM Studio, local inference, agents |
-| Systems | Linux, operating systems, memory and processes |
-| Desktop & terminal | Slint, TUIs, Neovim, Hyprland |
-| Learning | Machine learning, AI benchmarks, game engines |
+```text
+LANGUAGES    Rust · Python · Bash · C · C++
+AI           Ollama · LM Studio · local inference · agents
+SYSTEMS      Linux · operating systems · memory · processes
+INTERFACES   Slint · TUIs · desktop applications
+WORKSPACE    Arch Linux · Hyprland · Neovim · Zsh · Kitty
+TOOLS        Git · GitHub
+```
 
-### Linux setup
+## `$ currently-exploring`
 
-Arch Linux · Hyprland · Neovim · Zsh · Kitty
+- [ ] Local AI inference and agent workflows
+- [ ] Rust desktop interfaces and terminal tools
+- [ ] Operating system fundamentals and low-level programming
+- [ ] LLM-generated code and SQL error analysis
+- [ ] Game engines and graphics experiments
 
-[Browse my Linux configuration](https://github.com/sairajKhilariArch/my-linux)
-
-## Currently exploring
-
-- Local AI inference and agent workflows.
-- Rust desktop interfaces and terminal tools.
-- Operating system fundamentals and low-level programming.
-- LLM-generated code and SQL error analysis.
-- Game engines and graphics experiments.
-
-## GitHub activity
+## `$ git activity`
 
 <div align="center">
 
@@ -73,14 +74,16 @@ Arch Linux · Hyprland · Neovim · Zsh · Kitty
 
 </div>
 
-## Let's connect
+## `$ contact`
 
-I'm interested in collaborating on Rust and Python developer tools, local AI experiments, systems projects and Linux configurations.
+Open to collaborating on Rust, Python, local AI and systems experiments.
 
 [GitHub](https://github.com/sairajKhilariArch) · [LinkedIn](https://www.linkedin.com/in/sairaj-khilari-5337b9288/) · [Email](mailto:sairajkhilari191918110+github1@gmail.com)
 
+---
+
 <div align="center">
 
-*Understand. Build. Experiment. Improve.*
+`sairaj@github:~$ keep building.` █
 
 </div>
