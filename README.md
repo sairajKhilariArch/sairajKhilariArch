@@ -1,89 +1,91 @@
 <!-- Contribution count is updated by .github/workflows/update-contributions.yml. Keep both markers. -->
-<div align="center">
+<div align="left">
 
-# `sairaj@github:~$` hello, world.
+# SAIRAJ<br>KHILARI<span>.</span>
 
-```text
-  SAIRAJ KHILARI
-  ─────────────────────────────────────────
-  RUST  /  PYTHON  /  LINUX  /  LOCAL AI
+**RUST / PYTHON / LINUX / LOCAL AI**
 
-  build things. break things. understand things.
-```
+Build things. Break things. Understand things.
 
-[Projects](#-ls-projects) · [Stack](#-cat-stacktxt) · [Learning](#-currently-exploring) · [Activity](#-git-activity) · [Contact](#-contact)
+[01 / ABOUT](#01--about) &nbsp; [02 / WORK](#02--selected-work) &nbsp; [03 / STACK](#03--toolkit) &nbsp; [04 / NOW](#04--in-progress) &nbsp; [05 / CONTACT](#05--contact)
 
 </div>
 
-## `$ whoami`
+---
 
-```text
-name       : Sairaj Khilari
-location   : India
-education  : MCA in Artificial Intelligence, Parul University
-interests  : systems, desktop software, local AI, developer tools
-approach   : understand the basics before adding complexity
-```
+## 01 / ABOUT
 
-I learn by building small tools, breaking them, fixing them and understanding what happens underneath. Rust is my choice for systems and desktop experiments; Python is my tool for automation and AI research.
+**STUDENT. BUILDER. SYSTEMS EXPLORER.**
 
-## `$ ls projects/`
+MCA in Artificial Intelligence · Parul University · India.
 
-| Directory | Description | Stack |
-|:---|:---|:---|
-| [`Saarthi-Studio/`](https://github.com/sairajKhilariArch/Saarthi-Studio) | Desktop AI workspace and coding tools | Rust |
-| [`YTDL-TUI/`](https://github.com/sairajKhilariArch/YTDL-TUI) | Terminal video and playlist downloader | Rust · TUI |
-| [`mandala-launcher/`](https://github.com/sairajKhilariArch/mandala-launcher) | Mobile shell with dynamic themes | Rust · Slint |
-| [`RuleBench/`](https://github.com/sairajKhilariArch/rule-interference-benchmark) | Semantic errors in generated code and SQL | Python · LLM |
-| [`my-linux/`](https://github.com/sairajKhilariArch/my-linux) | Personal Arch Linux configuration | Shell |
-| [`SOSLS-OS/`](https://github.com/sairajKhilariArch/SOSLS-OS) | Linux From Scratch experiment | Systems |
+I build software to understand how technology works underneath. Rust for systems and desktop tools. Python for automation and AI experiments.
 
-`$ ls --all` → [All repositories](https://github.com/sairajKhilariArch?tab=repositories)
+**Understand the basics before adding complexity.**
 
-## `$ cat stack.txt`
+---
 
-```text
-LANGUAGES    Rust · Python · Bash · C · C++
-AI           Ollama · LM Studio · local inference · agents
-SYSTEMS      Linux · operating systems · memory · processes
-INTERFACES   Slint · TUIs · desktop applications
-WORKSPACE    Arch Linux · Hyprland · Neovim · Zsh · Kitty
-TOOLS        Git · GitHub
-```
+## 02 / SELECTED WORK
 
-## `$ currently-exploring`
+| NO. | PROJECT | WHAT IT DOES | STACK |
+|:---|:---|:---|:---|
+| 01 | [SAARTHI-STUDIO](https://github.com/sairajKhilariArch/Saarthi-Studio) | Desktop AI workspace and coding tools | Rust |
+| 02 | [YTDL-TUI](https://github.com/sairajKhilariArch/YTDL-TUI) | Terminal video and playlist downloader | Rust / TUI |
+| 03 | [MANDALA-LAUNCHER](https://github.com/sairajKhilariArch/mandala-launcher) | Mobile shell with dynamic themes | Rust / Slint |
+| 04 | [RULEBENCH](https://github.com/sairajKhilariArch/rule-interference-benchmark) | Semantic errors in generated code and SQL | Python / LLM |
+| 05 | [MY-LINUX](https://github.com/sairajKhilariArch/my-linux) | Personal Arch Linux configuration | Shell |
+| 06 | [SOSLS-OS](https://github.com/sairajKhilariArch/SOSLS-OS) | Linux From Scratch experiment | Systems |
 
-- [ ] Local AI inference and agent workflows
-- [ ] Rust desktop interfaces and terminal tools
-- [ ] Operating system fundamentals and low-level programming
-- [ ] LLM-generated code and SQL error analysis
-- [ ] Game engines and graphics experiments
+**[VIEW ALL REPOSITORIES →](https://github.com/sairajKhilariArch?tab=repositories)**
 
-## `$ git activity`
+---
 
-<div align="center">
+## 03 / TOOLKIT
 
-<img src="https://streak-stats.demolab.com?user=sairajKhilariArch&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+| FIELD | TOOLS |
+|:---|:---|
+| **01 / LANGUAGES** | Rust · Python · Bash · C · C++ |
+| **02 / AI** | Ollama · LM Studio · Local inference · Agents |
+| **03 / SYSTEMS** | Linux · Operating systems · Memory · Processes |
+| **04 / INTERFACES** | Slint · TUIs · Desktop applications |
+| **05 / WORKSPACE** | Arch Linux · Hyprland · Neovim · Zsh · Kitty |
+| **06 / VERSION CONTROL** | Git · GitHub |
 
-### <!-- CONTRIBUTIONS_START -->1383<!-- CONTRIBUTIONS_END --> contributions this year
+---
+
+## 04 / IN PROGRESS
+
+- Local AI inference and agent workflows.
+- Rust desktop interfaces and terminal tools.
+- Operating system fundamentals and low-level programming.
+- LLM-generated code and SQL error analysis.
+- Game engines and graphics experiments.
+
+### ACTIVITY / <!-- CONTRIBUTIONS_START -->1383<!-- CONTRIBUTIONS_END --> CONTRIBUTIONS THIS YEAR
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=sairajKhilariArch&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sairajKhilariArch/sairajKhilariArch/output/github-contribution-grid-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/sairajKhilariArch/sairajKhilariArch/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution graph" />
 </picture>
 
-</div>
+---
 
-## `$ contact`
+## 05 / CONTACT
+
+**LET'S BUILD SOMETHING THAT WORKS.**
 
 Open to collaborating on Rust, Python, local AI and systems experiments.
 
-[GitHub](https://github.com/sairajKhilariArch) · [LinkedIn](https://www.linkedin.com/in/sairaj-khilari-5337b9288/) · [Email](mailto:sairajkhilari191918110+github1@gmail.com)
+| CHANNEL | LINK |
+|:---|:---|
+| EMAIL | [sairajkhilari191918110@gmail.com](mailto:sairajkhilari191918110@gmail.com) |
+| GITHUB | [@sairajKhilariArch](https://github.com/sairajKhilariArch) |
+| LINKEDIN | [CONNECT →](https://www.linkedin.com/in/sairaj-khilari-5337b9288/) |
 
 ---
 
-<div align="center">
-
-`sairaj@github:~$ keep building.` █
-
-</div>
+**SAIRAJ KHILARI ©** &nbsp; / &nbsp; BUILD. BREAK. UNDERSTAND.
