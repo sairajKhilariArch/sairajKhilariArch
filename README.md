@@ -163,7 +163,7 @@ Arch Linux / Hyprland<br>Neovim / Zsh<br>Kitty<br>Git / GitHub
 
 ## 05 / ACTIVITY
 
-### <!-- CONTRIBUTIONS_START -->0<!-- CONTRIBUTIONS_END --> CONTRIBUTIONS THIS YEAR
+### <!-- CONTRIBUTIONS_START -->113<!-- CONTRIBUTIONS_END --> CONTRIBUTIONS THIS YEAR
 
 <img src="https://streak-stats.demolab.com?user=sairajKhilariArch&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
 
